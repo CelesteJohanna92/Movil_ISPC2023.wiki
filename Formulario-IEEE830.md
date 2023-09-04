@@ -1,0 +1,3 @@
+Me complace compartir con ustedes el enlace a nuestra documentación centralizada en Google Drive. Este enlace proporciona acceso directo a nuestra documentación actualizada y permite la colaboración en tiempo real de todos nuestros integrantes, lo que facilita la revisión, edición y seguimiento de los avances del proyecto. Les invito a hacer clic en el siguiente enlace para acceder a la documentación completa 
+
+https://docs.google.com/document/d/1TGKwUreJlMcBSU1VwqZx4dFD2Bb_Vngx/edit?usp=drive_link&ouid=106384947541107243520&rtpof=true&sd=true
