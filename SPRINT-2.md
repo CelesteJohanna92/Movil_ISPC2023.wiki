@@ -4,4 +4,6 @@
 
 (15-10) Reunión para definir y asignar las tareas restantes del Sprint 2.
 
-(18-10) Reunion para aclarar tareas a resolver y proximas reuniones.
+(18-10) Reunión para aclarar tareas a resolver y próximas reuniones.
+
+(19-10) Reunión para despejar dudas y sincronizar tareas. Formación de sub grupos de trabajo.
