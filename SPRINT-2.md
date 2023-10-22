@@ -7,3 +7,5 @@
 (18-10) Reunión para aclarar tareas a resolver y próximas reuniones.
 
 (19-10) Reunión para despejar dudas y sincronizar tareas. Formación de sub grupos de trabajo.
+
+(21-10) Reunión de trabajo sobre Categorías e inicio.
