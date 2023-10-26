@@ -1,6 +1,6 @@
 # Dailys
 
-*### *(22-9) Definición de tareas de Sprint.**
+### **(22-9) Definición de tareas de Sprint.**
 Después de haber definido las historias de usuario para el Sprint, procedemos  a desglosar las tareas correspondiente para cada integrante del equipo.
 
 ### **(27-9)Definición de pantallas activitys.**
