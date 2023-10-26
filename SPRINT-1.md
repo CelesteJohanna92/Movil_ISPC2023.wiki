@@ -13,5 +13,5 @@ Nos reunimos para centrarnos en revisar y discutir los avances realizados en el 
  Esta reunión se enfocó en revisar y finalizar los detalles pendientes en el desarrollo del proyecto, y la preparación/planificación de la demostración que se presentará en cuanto a vista y navegabilidad de la App.
 
 
-# Retrospectiva
+# Retrospective
 ![RETROSPECTIVA SPRINT(1)](https://github.com/CelesteJohanna92/Movil_ISPC2023/assets/106705901/fcdb433b-7558-404f-99a5-e5e1abea0868)
