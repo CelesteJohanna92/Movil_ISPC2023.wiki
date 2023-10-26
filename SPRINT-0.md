@@ -1,6 +1,6 @@
 # Dailys
 
-**(25-8) Reorganización del equipo y definición del proyecto.**
+### **(25-8) Reorganización del equipo y definición del proyecto.**
 
 Reunión para ajustar las piezas del equipo y establecer las bases sólidas para el proyecto que vamos a emprender.
 
@@ -8,7 +8,7 @@ Reunión para ajustar las piezas del equipo y establecer las bases sólidas para
 
 
 
-**(1-9) Organización y Asignación de tareas en cuanto a documentación inicial del proyecto.**
+### **(1-9) Organización y Asignación de tareas en cuanto a documentación inicial del proyecto.**
 
 En este enfoque inicial nos centramos en; que el equipo esté bien organizado y que todos tengan una comprensión clara de lo que se espera de ellos.
 
