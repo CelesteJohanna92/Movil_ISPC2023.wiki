@@ -11,3 +11,9 @@
 (21-10) Reunión de trabajo sobre Categorías e inicio.
 
 (25-10) Reunión para fortalecer nuestro flujo de trabajo en equipo y alcanzar un nivel de eficiencia y colaboración. 
+
+
+
+
+
+# Retrospective
