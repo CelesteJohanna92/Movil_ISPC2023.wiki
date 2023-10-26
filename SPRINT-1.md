@@ -10,7 +10,7 @@ Nos reunimos para especificar y clarificar las características visuales y funci
 Nos reunimos para centrarnos en revisar y discutir los avances realizados en el proyecto hasta la fecha: hitos alcanzados, tareas completadas, y algunos problemas identificados que nos proponemos modificar/solucionar.
 
 ### **(30-9) Ultimando detalles y presentación demo activitys.**
- Esta reunión se enfocó en revisar y finalizar los detalles pendientes en el desarrollo del proyecto, y la preparación y planificación de la demostración que se presentará en cuanto a vista y navegabilidad de la App.
+ Esta reunión se enfocó en revisar y finalizar los detalles pendientes en el desarrollo del proyecto, y la preparación/planificación de la demostración que se presentará en cuanto a vista y navegabilidad de la App.
 
 
 # Retrospectiva
