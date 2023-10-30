@@ -25,3 +25,4 @@ El propósito de esta reunión fué mejorar la forma en que el equipo trabaja en
 
 
 # Retrospective
+![Sprint 2](https://github.com/CelesteJohanna92/Movil_ISPC2023/assets/106705901/16a9e001-1842-48c0-893e-89d17182b8ee)
