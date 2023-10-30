@@ -3,3 +3,6 @@
 # Evidencia de caso de prueba con Selenium.
 (Se dejó evidenciado en el repositorio la carpeta "Testing Automatización" con el archivo.side de la prueba)
 
+
+
+[Video de accesibilidad de la app](https://drive.google.com/file/d/1lJHHFHhfGITrZfRE4PIeBAIDPUFdfbh7/view?usp=sharing)
