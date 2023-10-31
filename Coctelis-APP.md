@@ -25,8 +25,10 @@ Interfaz de usuario amigable y atractiva.
 Desarrollada en Android Studio
 Lenguaje de programación Java
 Base de datos SQLite para almacenar y gestionar las recetas de cócteles.
+
 [Requisitos del Sistema](https://github.com/CelesteJohanna92/Movil_ISPC2023#requisitos-del-sistema)
 Dispositivo Android con sistema operativo Android 5.0 (Lollipop) o superior.
+
 [Contribución](https://github.com/CelesteJohanna92/Movil_ISPC2023#contribuci%C3%B3n)
 ¡Agradecemos tus contribuciones para hacer de Coctelis una mejor aplicación! Si deseas contribuir, sigue estos pasos:
 
@@ -41,7 +43,9 @@ Abre una solicitud de extracción en GitHub.
 Si tienes alguna pregunta o sugerencia, no dudes en ponerte en contacto con el equipo de Coctelis:
 
 Email: [contact@OptimusWeb.com](mailto:contact@OptimusWeb.com)
+
 Sitio web: https://optimusweb.com/
+
 ¡Disfruta de Coctelis y bebe con responsabilidad!
 
 © 2023 OptimusWeb
