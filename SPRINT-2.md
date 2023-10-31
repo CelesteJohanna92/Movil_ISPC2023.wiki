@@ -10,7 +10,9 @@ En la reunión, se discuten y definien las tareas específicas que aún deben re
 ### **(18-10) Reunión para aclarar tareas a resolver y próximas reuniones.**
 En esta reunión abordamos la clarificación de dudas sobre tareas asignadas y planteamos ajustes en las reuniones futuras para mejorar la comodidad y la eficiencia del equipo de trabajo en cuanto a la asistencia/participación de las mismas.
 
-### **(19-10) Reunión para despejar dudas y sincronizar tareas. Formación de subgrupos de trabajo.**
+### **(19-10) Reunión para despejar dudas y s
+![Sprint 2](https://github.com/CelesteJohanna92/Movil_ISPC2023/assets/106705901/b6dea26d-90af-4a4f-bebf-74b95f89a8bd)
+incronizar tareas. Formación de subgrupos de trabajo.**
 Durante la reunión se proporciona espacio para que los miembros del equipo expresen preguntas o inquietudes relacionadas con el trabajo en curso. Aclaramos conceptos en las tareas asignadas y tratamos de garantizar una comprensión uniforme entre los miembros del equipo.
 Dividimos el equipo principal en unidades más pequeñas ,para así enfocarse en tareas o aspectos específicos del proyecto que están directamente relacionados.
 
