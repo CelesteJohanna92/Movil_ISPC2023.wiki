@@ -20,6 +20,9 @@ Dividimos el equipo principal en unidades más pequeñas ,para así enfocarse en
 ### **(25-10) Reunión para fortalecer nuestro flujo de trabajo en equipo y alcanzar un nivel de eficiencia y colaboración.** 
 El propósito de esta reunión fué mejorar la forma en que el equipo trabaja en conjunto, optimizar el flujo de trabajo y fomentar un ambiente de colaboración más efectiva.
 
+### **(27-10-23) Reunión enfocada al planteo y planeamiento de los posibles bugs de la aplicación.**
+El propósito de esta reunión fue el de comenzar a visualizar algunos de los posibles errores, así como también la organización para afrontar los mismos, siendo el caso de fallas en la función del botón para retroceder en la página de editar recetas. Se estableció un plazo de 24 horas para realizar un recuento de las fallas e intentar solucionarlas de forma individual.
+
 ### **(28-10-23) Reunión de trabajo para solucionar bugs y problemas de la aplicación.**
 El propósito de esta reunión fue juntarnos como grupo a ver los errores que surgieron y así poder solucionarlos. Uno de los errores que teníamos era que no se veían las imágenes de las recetas cargadas y no se mostraban los ingredientes de la receta. Además, luego de solucionar esos y otros problemas, nos pusimos de acuerdo para que todos vayamos subiendo nuestra parte sin sobrescribir los archivos de los demás. Luego, acordamos lo que cada uno debía seguir trabajando sobre la app y realizamos la división de las páginas para que practiquemos para realizar el video de demostración.
 
