@@ -39,6 +39,7 @@ Realiza tus cambios y asegúrate de que las pruebas pasen.
 Haz un commit de tus cambios (git commit -m 'Agrega nueva función').
 Sube tus cambios a tu rama (git push origin feature/nueva-funcion).
 Abre una solicitud de extracción en GitHub.
+
 [Contacto](https://github.com/CelesteJohanna92/Movil_ISPC2023#contacto)
 Si tienes alguna pregunta o sugerencia, no dudes en ponerte en contacto con el equipo de Coctelis:
 
