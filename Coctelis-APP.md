@@ -15,6 +15,7 @@ Posibilidad de agregar tus recetas de cócteles personalizadas.
 Guardar tu receta en la aplicación.
 Revisión de recetas por parte de la comunidad.
 Interfaz de usuario amigable y atractiva.
+
 [Capturas de Plantillas - muesta de algunas plantillas de la aplicación.](https://github.com/CelesteJohanna92/Movil_ISPC2023#capturas-de-plantillas---muesta-de-algunas-plantillas-de-la-aplicaci%C3%B3n)
 
 
